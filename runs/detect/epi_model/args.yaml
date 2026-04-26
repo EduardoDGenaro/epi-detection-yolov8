@@ -1,11 +1,11 @@
 task: detect
 mode: train
-model: yolo26n.pt
-data: C:\Dev\python\edi-computer-vision\training\../dataset/data.yaml
+model: yolov8n.pt
+data: dataset/dataset.yaml
 epochs: 50
 time: null
 patience: 100
-batch: 16
+batch: 8
 imgsz: 640
 save: true
 save_period: -1
@@ -13,7 +13,7 @@ cache: false
 device: cpu
 workers: 8
 project: null
-name: epi_model
+name: epi_model-2
 exist_ok: false
 pretrained: true
 optimizer: auto
@@ -80,6 +80,7 @@ warmup_momentum: 0.8
 warmup_bias_lr: 0.1
 box: 7.5
 cls: 0.5
+cls_pw: 0.0
 dfl: 1.5
 pose: 12.0
 kobj: 1.0
@@ -106,4 +107,4 @@ auto_augment: randaugment
 erasing: 0.4
 cfg: null
 tracker: botsort.yaml
-save_dir: C:\Dev\python\edi-computer-vision\runs\detect\epi_model
+save_dir: C:\Users\eduar\Desktop\Projeto programmers\edi-computer-vision\runs\detect\epi_model-2
