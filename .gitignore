@@ -1,0 +1,33 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local editor and tooling files
+.vscode/
+.idea/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+
+# Data and generated artifacts
+dataset/
+EDIs/
+*.pt
+*.onnx
+*.engine
+*.tflite
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
